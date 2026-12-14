@@ -5,4 +5,4 @@
 [submodule "docker-cross-compiler"]
 	path = docker-cross-compiler
 	url = https://git.mixedup.dev/ReFuel/docker-cross-compiler
-	branch = stable
+	branch = master
