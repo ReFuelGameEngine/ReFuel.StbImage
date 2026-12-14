@@ -3,11 +3,11 @@ run-name: Building with docker container.
 on:
   workflow_dispatch:
       inputs:
-      version_suffix:
-        description: "Optional version suffix."
-        required: false
-        type: string
-        default: -rc.1
+        version_suffix:
+          description: "Optional version suffix."
+          required: false
+          type: string
+          default: -rc.1
   push:
     tags:
       - '*'
