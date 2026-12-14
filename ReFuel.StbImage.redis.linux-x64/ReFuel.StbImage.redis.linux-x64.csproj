@@ -3,11 +3,16 @@
 
   <PropertyGroup>
     <!-- Nuget Properties. -->
-    <Version>1.0.0$(VersionSuffix)</Version>
+    <Version>1.0.1$(VersionSuffix)</Version>
     <PackageReleaseNotes>* Initial release.</PackageReleaseNotes>
     <NoBuild>true</NoBuild>
     <IncludeBuildOutput>false</IncludeBuildOutput>
     <NuspecFile>../etc/native.nuspec</NuspecFile>
     <NuspecProperties>version=$(Version);rid=linux-x64;dllname=libstbi.so</NuspecProperties>
+
+    <PackageReleaseNotes>
+      ### 1.0.1
+      * Update to stb commit f7f20f39.
+    </PackageReleaseNotes>
   </PropertyGroup>
 </Project>
