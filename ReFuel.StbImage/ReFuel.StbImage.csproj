@@ -9,11 +9,14 @@
   <PropertyGroup>
     <!-- Nuget Properties. -->
     <PackageId>ReFuel.StbImage</PackageId>
-    <Version>2.1.1$(VersionSuffix)</Version>
+    <Version>2.1.2$(VersionSuffix)</Version>
     <Description>
       A C# wrapper for the ubiquitous stb_image.h and stb_image_write.h library.
     </Description>
     <PackageReleaseNotes>
+# 2.1.2
+* Update native dependencies.
+
 # 2.1.1
 * Move redistributables to their own packages which can be updated incrementally as required.
 
